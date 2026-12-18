@@ -5,6 +5,7 @@
  * while it speaks. IntroDialog only measures and renders.
  */
 
+import { tr } from '../i18n/domTranslate';
 import {
   INTRO_CAMERA_CHARACTER_RISE_WORLD,
   INTRO_CAMERA_MIN_CHAR_VISIBLE_WORLD,
@@ -47,7 +48,7 @@ function cutAtWords(text: string, budget: number): string[] {
 export function dialogMessages(lines: readonly string[], budget: number): string[] {
   const messages: string[] = [];
   for (const line of lines) {
-    const text = line.replace(/\s+/g, ' ').trim();
+    const text = tr(line.replace(/\s+/g, ' ').trim());
     if (text === '') continue;
     if (text.length <= budget) {
       messages.push(text);

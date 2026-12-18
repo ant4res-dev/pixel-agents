@@ -7,9 +7,12 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 
 import App from './App.tsx';
+import { startPortugueseTranslation } from './i18n/domTranslate';
 import { isBrowserRuntime } from './runtime';
 
 async function main() {
+  // Tradução pt-BR da interface (liga pelo idioma do navegador; ver i18n/domTranslate.ts).
+  startPortugueseTranslation();
   // browserMock is for Vite dev mode only (UI prototyping without a server).
   // In standalone server mode, assets are loaded server-side and sent over WebSocket.
   if (isBrowserRuntime && import.meta.env.DEV) {

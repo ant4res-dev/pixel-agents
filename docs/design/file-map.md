@@ -172,6 +172,9 @@ webview-ui/                          React 19 + Canvas UI (depends only on core/
     browserMock.ts                   Standalone-browser asset fetch + message injection
     testHooks.ts                     window globals exposed for e2e (officeState, helpers)
     main.tsx                         React entry (StrictMode + createRoot)
+    i18n/                            Tradução pt-BR (fork ant4res-dev)
+      ptBR.ts                        Tabela inglês → português
+      domTranslate.ts                Traduz texto/atributos do DOM; liga pelo idioma do navegador
     App.tsx                          Composition root (hooks + components + EditActionBar)
     constants.ts                     Webview magic numbers/strings
     notificationSound.ts             Web Audio API chime, audio only: playChime(moment) — the done chime for turnDone and waitingForInput, the permission tap for permissionRequest, gated by the master switch and the moment's switch (read from settings/settingsStore.ts), at the set volume — previewChime(volume) for the slider, unlockAudio; the e2e `playedSounds` log (recorded before the gates)
